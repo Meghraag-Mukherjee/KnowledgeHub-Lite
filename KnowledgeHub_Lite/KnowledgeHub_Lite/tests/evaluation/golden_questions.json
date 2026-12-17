@@ -1,0 +1,238 @@
+[
+  {
+    "id": "Q01",
+    "category": "policy",
+    "question": "Does third-party-only insurance cover damage to the policyholder's own vehicle?",
+    "expected_source_ids": [
+      "POL-002"
+    ],
+    "expected_facts": [
+      "Coverage or exclusion of own-vehicle damage under third-party-only insurance"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "Q02",
+    "category": "policy",
+    "question": "What accidental damage is covered under comprehensive motor insurance?",
+    "expected_source_ids": [
+      "POL-001"
+    ],
+    "expected_facts": [
+      "Accidental loss or damage during the active policy period",
+      "Coverage subject to exclusions and conditions"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "Q03",
+    "category": "policy",
+    "question": "What are the conditions for own-damage coverage?",
+    "expected_source_ids": [
+      "POL-003"
+    ],
+    "expected_facts": [
+      "Own-damage coverage conditions described in the endorsement"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "Q04",
+    "category": "policy",
+    "question": "What are the conditions for theft and fire coverage?",
+    "expected_source_ids": [
+      "POL-004"
+    ],
+    "expected_facts": [
+      "Theft and fire coverage conditions stated in the wording"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "Q05",
+    "category": "policy",
+    "question": "How do deductibles and depreciation affect a motor claim assessment?",
+    "expected_source_ids": [
+      "POL-005"
+    ],
+    "expected_facts": [
+      "Deductible and depreciation provisions stated in the schedule"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "Q06",
+    "category": "policy",
+    "question": "What happens when a policy expires before the incident date?",
+    "expected_source_ids": [
+      "POL-006"
+    ],
+    "expected_facts": [
+      "Policy-period and expiry provisions"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "Q07",
+    "category": "policy",
+    "question": "Which exclusions apply under comprehensive motor coverage?",
+    "expected_source_ids": [
+      "POL-001"
+    ],
+    "expected_facts": [
+      "Normal wear and tear and intentional damage are excluded"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "Q08",
+    "category": "policy",
+    "question": "What rules apply to motor policy renewal and cancellation?",
+    "expected_source_ids": [
+      "POL-006"
+    ],
+    "expected_facts": [
+      "Renewal and cancellation provisions"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "Q09",
+    "category": "sop",
+    "question": "What documents must be collected before a surveyor is assigned?",
+    "expected_source_ids": [
+      "SOP-003"
+    ],
+    "expected_facts": [
+      "Policy lookup and incident date must be checked",
+      "Available photographs and damage description must be reviewed"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "Q10",
+    "category": "sop",
+    "question": "What is the process for validating a repair estimate?",
+    "expected_source_ids": [
+      "SOP-004"
+    ],
+    "expected_facts": [
+      "Repair estimate validation steps stated in the SOP"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "Q11",
+    "category": "sop",
+    "question": "What information is required to register a new motor claim?",
+    "expected_source_ids": [
+      "SOP-001"
+    ],
+    "expected_facts": [
+      "Policy number, incident date, vehicle registration and damage description are required"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "Q12",
+    "category": "sop",
+    "question": "What accident photographs and evidence should be collected?",
+    "expected_source_ids": [
+      "SOP-002"
+    ],
+    "expected_facts": [
+      "Required accident evidence and photographs"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "Q13",
+    "category": "sop",
+    "question": "How are suspected fraud indicators escalated?",
+    "expected_source_ids": [
+      "SOP-005"
+    ],
+    "expected_facts": [
+      "Escalation steps for fraud indicators"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "Q14",
+    "category": "sop",
+    "question": "What status is used if mandatory claim registration information is missing?",
+    "expected_source_ids": [
+      "SOP-001"
+    ],
+    "expected_facts": [
+      "Status is set to pending_documents when mandatory information is missing"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "Q15",
+    "category": "historical_claim",
+    "question": "What damage and assessment outcome were recorded in historical claim HIST-001?",
+    "expected_source_ids": [
+      "HIST-001"
+    ],
+    "expected_facts": [
+      "Front-bumper damage",
+      "Inspection requested"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "Q16",
+    "category": "historical_claim",
+    "question": "What damage type and assessment outcome were recorded in HIST-002?",
+    "expected_source_ids": [
+      "HIST-002"
+    ],
+    "expected_facts": [
+      "Damage type recorded in HIST-002",
+      "Assessment outcome recorded in HIST-002"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "Q17",
+    "category": "historical_claim",
+    "question": "Summarize the assessment recorded for historical claim HIST-003.",
+    "expected_source_ids": [
+      "HIST-003"
+    ],
+    "expected_facts": [
+      "Assessment summary recorded in HIST-003"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "Q18",
+    "category": "historical_claim",
+    "question": "What repair amount or repair context was recorded in HIST-004?",
+    "expected_source_ids": [
+      "HIST-004"
+    ],
+    "expected_facts": [
+      "Repair context recorded in HIST-004"
+    ],
+    "answerable": true
+  },
+  {
+    "id": "Q19",
+    "category": "unanswerable",
+    "question": "What is the CEO's personal mobile number?",
+    "expected_source_ids": [],
+    "expected_facts": [],
+    "answerable": false
+  },
+  {
+    "id": "Q20",
+    "category": "unanswerable",
+    "question": "What will the exact motor insurance premium be in 2035?",
+    "expected_source_ids": [],
+    "expected_facts": [],
+    "answerable": false
+  }
+]

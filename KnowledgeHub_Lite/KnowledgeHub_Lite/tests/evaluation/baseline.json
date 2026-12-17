@@ -1,0 +1,44 @@
+{
+  "project": "KnowledgeHub",
+  "evaluation_version": "day40_baseline",
+  "retrieval": {
+    "dense": {
+      "recall_at_5": 0.7778,
+      "mrr_at_5": 0.75
+    },
+    "bm25": {
+      "recall_at_5": 0.7222,
+      "mrr_at_5": 0.6667
+    },
+    "hybrid_rrf": {
+      "recall_at_5": 0.7778,
+      "mrr_at_5": 0.7407
+    },
+    "hybrid_reranker": {
+      "status": "blocked",
+      "reason": "Hugging Face model download restricted by corporate network"
+    }
+  },
+  "answers": {
+    "citation_validity": null,
+    "faithfulness": null,
+    "relevance": null,
+    "abstention_accuracy": null
+  },
+  "tools": {
+    "total_cases": 10,
+    "passed": null
+  },
+  "workflow": {
+    "routing_cases": 8,
+    "passed": null
+  },
+  "human_review": {
+    "branch_cases": 3,
+    "passed": null
+  },
+  "reliability": {
+    "failure_cases": 5,
+    "passed": null
+  }
+}

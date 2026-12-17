@@ -1,0 +1,105 @@
+[
+  {
+    "id": "T01",
+    "tool": "get_claim_details",
+    "arguments": {
+      "claim_id": "CLM-1004"
+    },
+    "expected_ok": true
+  },
+  {
+    "id": "T02",
+    "tool": "get_claim_details",
+    "arguments": {
+      "claim_id": "CLM-9999"
+    },
+    "expected_ok": false,
+    "expected_error_code": "CLAIM_NOT_FOUND"
+  },
+  {
+    "id": "T03",
+    "tool": "get_claim_details",
+    "arguments": {
+      "claim_id": "INVALID"
+    },
+    "expected_ok": false,
+    "expected_error_code": "INVALID_CLAIM_ID"
+  },
+  {
+    "id": "T04",
+    "tool": "lookup_policy_coverage",
+    "arguments": {
+      "policy_number": "POLICY-5004",
+      "incident_date": "2026-10-18",
+      "damage_type": "front_bumper"
+    },
+    "expected_ok": true,
+    "expected_coverage_result": "covered"
+  },
+  {
+    "id": "T05",
+    "tool": "lookup_policy_coverage",
+    "arguments": {
+      "policy_number": "POLICY-5005",
+      "incident_date": "2026-10-18",
+      "damage_type": "front_bumper"
+    },
+    "expected_ok": true,
+    "expected_coverage_result": "not_covered"
+  },
+  {
+    "id": "T06",
+    "tool": "lookup_policy_coverage",
+    "arguments": {
+      "policy_number": "POLICY-5002",
+      "incident_date": "2026-05-10",
+      "damage_type": "front_bumper"
+    },
+    "expected_ok": true,
+    "expected_coverage_result": "not_covered"
+  },
+  {
+    "id": "T07",
+    "tool": "lookup_policy_coverage",
+    "arguments": {
+      "policy_number": "POLICY-5004",
+      "incident_date": "invalid-date",
+      "damage_type": "front_bumper"
+    },
+    "expected_ok": false,
+    "expected_error_code": "INVALID_INPUT"
+  },
+  {
+    "id": "T08",
+    "tool": "calculate_repair_estimate",
+    "arguments": {
+      "damage_type": "front_bumper",
+      "vehicle_type": "hatchback",
+      "severity": "moderate"
+    },
+    "expected_ok": true,
+    "expected_total": 29500.0
+  },
+  {
+    "id": "T09",
+    "tool": "calculate_repair_estimate",
+    "arguments": {
+      "damage_type": "front_bumper",
+      "vehicle_type": "hatchback",
+      "severity": "invalid"
+    },
+    "expected_ok": false,
+    "expected_error_code": "INVALID_INPUT"
+  },
+  {
+    "id": "T10",
+    "tool": "calculate_repair_estimate",
+    "arguments": {
+      "damage_type": "unknown_damage",
+      "vehicle_type": "sedan",
+      "severity": "moderate"
+    },
+    "expected_ok": false,
+    "expected_error_code": "RATE_NOT_FOUND"
+  }
+]

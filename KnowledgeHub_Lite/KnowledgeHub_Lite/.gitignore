@@ -1,0 +1,40 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.genai/
+*.egg-info/
+
+# Databases and checkpoints
+*.sqlite
+*.sqlite3
+*.sqlite-shm
+*.sqlite-wal
+*.db
+
+# Generated vector databases
+chroma_db/
+chroma_db_backup/
+chroma_db_old/
+
+# Logs and generated outputs
+*.log
+*.jsonl
+regression_results.txt
+dependency_report.txt
+dependency_check.txt
+project_structure.txt
+
+# Local storage
+storage/
+
+# Editor files
+.vscode/
+.idea/
